@@ -1,0 +1,136 @@
+﻿category,title,file,width,height
+desktop,Home and event discovery,desktop/01-home.png,1440,1902
+sections,Brand story · Desktop,sections/desktop-01-home-brand-story.png,1296,161
+sections,Event discovery and filters · Desktop,sections/desktop-01-home-event-discovery.png,1296,642
+sections,Featured concert · Desktop,sections/desktop-01-home-featured-event.png,1296,570
+sections,Footer and help links · Desktop,sections/desktop-01-home-footer.png,1440,204
+sections,Header and account navigation · Desktop,sections/desktop-01-home-header.png,1440,100
+sections,Home introduction · Desktop,sections/desktop-01-home-introduction.png,1296,165
+sections,Waiting room introduction · Desktop,sections/desktop-01-home-queue-information.png,1296,99
+desktop,Event search,desktop/02-event-search.png,1425,2042
+desktop,Genre and city filtering,desktop/03-event-filters.png,1425,1902
+desktop,Event detail and sale reminder,desktop/04-event-detail.png,1359,990
+sections,Event details dialog · Desktop,sections/desktop-04-event-detail-event-detail-dialog.png,573,593
+desktop,Ticket sale schedule,desktop/05-sale-schedule.png,1359,990
+sections,Sale schedule dialog · Desktop,sections/desktop-05-sale-schedule-sale-schedule-dialog.png,573,537
+desktop,Waiting room in progress,desktop/06-waiting-room.png,1425,1115
+desktop,Waiting room admission ready,desktop/07-waiting-room-ready.png,1425,1134
+desktop,Seat map and available zones,desktop/08-seat-selection-empty.png,1425,1243
+sections,Empty booking summary · Desktop,sections/desktop-08-seat-selection-empty-booking-summary-empty.png,346,578
+sections,Venue map and seat availability · Desktop,sections/desktop-08-seat-selection-empty-seat-map.png,931,678
+desktop,Selected seats and running total,desktop/09-seat-selection-selected.png,1425,1243
+sections,Selected ticket summary · Desktop,sections/desktop-09-seat-selection-selected-booking-summary-selected.png,346,625
+sections,Selected seats on the venue map · Desktop,sections/desktop-09-seat-selection-selected-seat-selection.png,931,678
+desktop,Four-ticket limit feedback,desktop/10-ticket-limit.png,1425,1243
+desktop,Checkout and VNPAY payment option,desktop/11-checkout-vnpay.png,1425,1167
+sections,Checkout price summary · Desktop,sections/desktop-11-checkout-vnpay-checkout-summary.png,346,608
+sections,Customer contact form · Desktop,sections/desktop-11-checkout-vnpay-customer-information.png,931,318
+sections,Payment method selection · Desktop,sections/desktop-11-checkout-vnpay-payment-methods.png,931,265
+desktop,Checkout and MoMo payment option,desktop/12-checkout-momo.png,1425,1167
+desktop,Checkout validation feedback,desktop/13-checkout-validation.png,1425,1214
+desktop,Purchase confirmation and ticket preview,desktop/14-purchase-success.png,1425,1061
+sections,Purchase confirmation · Desktop,sections/desktop-14-purchase-success-purchase-confirmation.png,776,790
+sections,Electronic ticket preview · Desktop,sections/desktop-14-purchase-success-sample-ticket.png,776,329
+desktop,Account overview,desktop/15-account-overview.png,1425,1601
+sections,Account navigation · Desktop,sections/desktop-15-account-overview-account-navigation.png,221,477
+sections,Recent orders · Desktop,sections/desktop-15-account-overview-account-order-history.png,1044,255
+sections,Next event ticket · Desktop,sections/desktop-15-account-overview-next-event-ticket.png,1044,301
+desktop,Ticket wallet with purchase history,desktop/16-my-tickets.png,1425,1621
+desktop,Upcoming tickets filter,desktop/17-upcoming-tickets.png,1425,1312
+desktop,Past tickets filter,desktop/18-past-tickets.png,1425,1003
+desktop,Order history,desktop/19-order-history.png,1425,1096
+desktop,"Order detail, payment and individual tickets",desktop/20-order-detail.png,1425,2623
+sections,Individual ticket and download · Desktop,sections/desktop-20-order-detail-individual-ticket.png,1044,263
+sections,Order documents · Desktop,sections/desktop-20-order-detail-order-documents.png,1044,505
+sections,Order progress timeline · Desktop,sections/desktop-20-order-detail-order-progress.png,1044,89
+sections,Recipient and payment details · Desktop,sections/desktop-20-order-detail-recipient-and-payment.png,1044,273
+desktop,PDF document download center,desktop/21-documents-center.png,1425,1693
+sections,Document download controls · Desktop,sections/desktop-21-documents-center-document-download-options.png,1044,505
+sections,Invoice request entry · Desktop,sections/desktop-21-documents-center-invoice-request-empty.png,1044,295
+desktop,Invoice request form,desktop/22-invoice-request-form.png,1359,990
+sections,Invoice request dialog · Desktop,sections/desktop-22-invoice-request-form-invoice-request-dialog.png,573,681
+desktop,Saved invoice request,desktop/23-invoice-request-saved.png,1425,1808
+sections,Saved invoice details · Desktop,sections/desktop-23-invoice-request-saved-invoice-request-saved.png,1044,409
+desktop,User profile and contact information,desktop/24-user-profile.png,1425,1228
+sections,Profile contact form · Desktop,sections/desktop-24-user-profile-user-profile-form.png,1044,416
+desktop,Help and frequently asked questions,desktop/25-help-faq.png,1359,990
+desktop,Booking terms,desktop/26-booking-terms.png,1359,990
+desktop,Account data and privacy,desktop/27-data-privacy.png,1359,990
+desktop,About the Nhịp concept,desktop/28-about-nhip.png,1359,990
+desktop,Event reminder saved,desktop/29-event-reminder-saved.png,1359,990
+desktop,No matching events feedback,desktop/30-no-event-results.png,1425,1686
+sections,No matching events · Desktop,sections/desktop-30-no-event-results-empty-event-results.png,1296,426
+desktop,Order not found state,desktop/31-order-not-found.png,1440,1000
+desktop,Profile save confirmation,desktop/32-profile-save-confirmation.png,1425,1267
+mobile,Home and event discovery,mobile/01-home.png,375,2727
+sections,Brand story · Mobile,sections/mobile-01-home-brand-story.png,351,261
+sections,Event discovery and filters · Mobile,sections/mobile-01-home-event-discovery.png,351,938
+sections,Featured concert · Mobile,sections/mobile-01-home-featured-event.png,351,923
+sections,Footer and help links · Mobile,sections/mobile-01-home-footer.png,375,279
+sections,Header and account navigation · Mobile,sections/mobile-01-home-header.png,375,80
+sections,Home introduction · Mobile,sections/mobile-01-home-introduction.png,351,178
+sections,Waiting room introduction · Mobile,sections/mobile-01-home-queue-information.png,351,132
+mobile,Event search,mobile/02-event-search.png,375,2833
+mobile,Genre and city filtering,mobile/03-event-filters.png,375,2254
+mobile,Event detail and sale reminder,mobile/04-event-detail.png,375,812
+sections,Event details dialog · Mobile,sections/mobile-04-event-detail-event-detail-dialog.png,340,522
+mobile,Ticket sale schedule,mobile/05-sale-schedule.png,375,812
+sections,Sale schedule dialog · Mobile,sections/mobile-05-sale-schedule-sale-schedule-dialog.png,340,545
+mobile,Waiting room in progress,mobile/06-waiting-room.png,375,1177
+mobile,Waiting room admission ready,mobile/07-waiting-room-ready.png,375,1186
+mobile,Seat map and available zones,mobile/08-seat-selection-empty.png,375,1959
+sections,Empty booking summary · Mobile,sections/mobile-08-seat-selection-empty-booking-summary-empty.png,351,572
+sections,Venue map and seat availability · Mobile,sections/mobile-08-seat-selection-empty-seat-map.png,351,781
+mobile,Selected seats and running total,mobile/09-seat-selection-selected.png,375,2071
+sections,Selected ticket summary · Mobile,sections/mobile-09-seat-selection-selected-booking-summary-selected.png,351,619
+sections,Selected seats on the venue map · Mobile,sections/mobile-09-seat-selection-selected-seat-selection.png,351,781
+mobile,Mobile sticky booking total and action,mobile/09b-sticky-booking-bar.png,390,844
+mobile,Four-ticket limit feedback,mobile/10-ticket-limit.png,375,2145
+mobile,Checkout and VNPAY payment option,mobile/11-checkout-vnpay.png,375,1921
+sections,Checkout price summary · Mobile,sections/mobile-11-checkout-vnpay-checkout-summary.png,351,605
+sections,Customer contact form · Mobile,sections/mobile-11-checkout-vnpay-customer-information.png,351,400
+mobile,Checkout and MoMo payment option,mobile/12-checkout-momo.png,375,1921
+sections,Payment method selection · Mobile,sections/mobile-12-checkout-momo-payment-methods.png,351,275
+mobile,Checkout validation feedback,mobile/13-checkout-validation.png,375,1992
+mobile,Purchase confirmation and ticket preview,mobile/14-purchase-success.png,375,1160
+sections,Purchase confirmation · Mobile,sections/mobile-14-purchase-success-purchase-confirmation.png,351,834
+sections,Electronic ticket preview · Mobile,sections/mobile-14-purchase-success-sample-ticket.png,351,363
+mobile,Account overview,mobile/15-account-overview.png,375,2036
+sections,Account navigation · Mobile,sections/mobile-15-account-overview-account-navigation.png,351,139
+sections,Recent orders · Mobile,sections/mobile-15-account-overview-account-order-history.png,351,318
+sections,Next event ticket · Mobile,sections/mobile-15-account-overview-next-event-ticket.png,351,384
+mobile,Ticket wallet with purchase history,mobile/16-my-tickets.png,375,2082
+mobile,Upcoming tickets filter,mobile/17-upcoming-tickets.png,375,1673
+mobile,Past tickets filter,mobile/18-past-tickets.png,375,1299
+mobile,Order history,mobile/19-order-history.png,375,1399
+mobile,"Order detail, payment and individual tickets",mobile/20-order-detail.png,375,3096
+sections,Individual ticket and download · Mobile,sections/mobile-20-order-detail-individual-ticket.png,351,240
+sections,Order documents · Mobile,sections/mobile-20-order-detail-order-documents.png,351,549
+sections,Order progress timeline · Mobile,sections/mobile-20-order-detail-order-progress.png,351,99
+sections,Recipient and payment details · Mobile,sections/mobile-20-order-detail-recipient-and-payment.png,351,448
+mobile,PDF document download center,mobile/21-documents-center.png,375,2060
+sections,Document download controls · Mobile,sections/mobile-21-documents-center-document-download-options.png,351,549
+sections,Invoice request entry · Mobile,sections/mobile-21-documents-center-invoice-request-empty.png,351,358
+mobile,Invoice request form,mobile/22-invoice-request-form.png,375,812
+sections,Invoice request dialog · Mobile,sections/mobile-22-invoice-request-form-invoice-request-dialog.png,340,699
+mobile,Invoice request form lower fields and action,mobile/22b-invoice-request-form-bottom.png,375,812
+mobile,Saved invoice request,mobile/23-invoice-request-saved.png,375,2210
+sections,Saved invoice details · Mobile,sections/mobile-23-invoice-request-saved-invoice-request-saved.png,351,507
+mobile,User profile and contact information,mobile/24-user-profile.png,375,1627
+sections,Profile contact form · Mobile,sections/mobile-24-user-profile-user-profile-form.png,351,553
+mobile,Help and frequently asked questions,mobile/25-help-faq.png,375,812
+mobile,Booking terms,mobile/26-booking-terms.png,375,812
+mobile,Account data and privacy,mobile/27-data-privacy.png,375,812
+mobile,About the Nhịp concept,mobile/28-about-nhip.png,375,812
+mobile,Event reminder saved,mobile/29-event-reminder-saved.png,375,812
+mobile,No matching events feedback,mobile/30-no-event-results.png,375,2236
+sections,No matching events · Mobile,sections/mobile-30-no-event-results-empty-event-results.png,351,447
+mobile,Order not found state,mobile/31-order-not-found.png,375,1130
+mobile,Profile save confirmation,mobile/32-profile-save-confirmation.png,375,1666
+documents,Individual electronic ticket,documents/01-electronic-ticket.png,745,1053
+documents,Ticket bundle · page 1,documents/02-ticket-bundle-page-1.png,745,1053
+documents,Ticket bundle · page 2,documents/03-ticket-bundle-page-2.png,745,1053
+documents,Booking confirmation,documents/04-booking-confirmation.png,745,1053
+documents,Seat assignment confirmation,documents/05-seating-confirmation.png,745,1053
+documents,Payment confirmation,documents/06-payment-confirmation.png,745,1053
+documents,Invoice request summary,documents/07-invoice-request-summary.png,745,1053

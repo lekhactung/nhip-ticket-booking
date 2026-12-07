@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "specification": {
+    "path": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-plan-20261205-003709\\candidate.archify.md",
+    "sha256": "96816e945f1caae7d2fbaedf38205bc552e6f11f7820f66fcfd0ca9678ea3343",
+    "bytes": 14021
+  },
+  "artifact": {
+    "path": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-plan-20261205-003709\\ticketing-plan.html",
+    "sha256": "3c1796a13e80605afbd27687ec96e820a52b719ec77fc2d182ef6764f7eeeb43",
+    "bytes": 724044
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "not-run"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-plan-20261205-003709\\ticketing-plan.finalize.json",
+    "summaryReceipt": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-plan-20261205-003709\\ticketing-plan.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 4134,
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  }
+}

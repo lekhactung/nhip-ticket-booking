@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "02079d46-cea8-41cf-aca3-003e1d0cca86",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-production-identity-plan-20261206-193316\\candidate.archify.md",
+  "output": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-production-identity-plan-20261206-193316\\production-identity-plan.html",
+  "specification": {
+    "sha256": "e27cb03721608ba87e3c9950aee13cc4deff640967a5b9ff4e19358a145b9a9a",
+    "bytes": 10242
+  },
+  "artifact": {
+    "sha256": "0c19b4f610efdbcd2849b1feabf11eb3cb02bf21a9d6458d36968658f2dd41b6",
+    "bytes": 1160278
+  },
+  "explainer": {
+    "preparedSha256": "411f512d8817bf38544e65a40139c5549e6683503af734f785538fc76877d0d9",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "production-runtime",
+        "inline": true,
+        "sha256": "27f1031c90ae38e54fde637b3aa198af159776996290b8facf948695d8628627",
+        "bytes": 2580
+      },
+      {
+        "kind": "diagram-spec",
+        "id": "registration-verification",
+        "inline": true,
+        "sha256": "6e46e2b4a46043b00ddad3d7389c6823ea03c63524946f127ac98286a9a5cceb",
+        "bytes": 2267
+      }
+    ]
+  }
+}

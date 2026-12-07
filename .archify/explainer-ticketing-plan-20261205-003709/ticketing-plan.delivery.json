@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "cf1ffab0-2ef7-46fb-b539-8c4c2de0ee61",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-plan-20261205-003709\\candidate.archify.md",
+  "output": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-plan-20261205-003709\\ticketing-plan.html",
+  "specification": {
+    "sha256": "96816e945f1caae7d2fbaedf38205bc552e6f11f7820f66fcfd0ca9678ea3343",
+    "bytes": 14021
+  },
+  "artifact": {
+    "sha256": "3c1796a13e80605afbd27687ec96e820a52b719ec77fc2d182ef6764f7eeeb43",
+    "bytes": 724044
+  },
+  "explainer": {
+    "preparedSha256": "28affc6f38dcd22463db6fbc7bd667ae2aa1f3c0ce8447e7c27d37362b93e5a8",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "purchase-system",
+        "inline": true,
+        "sha256": "b1fc2b4c624f3f02ec6931387f97739f96b5d8a4419ecd6197257d59643b0753",
+        "bytes": 2033
+      }
+    ]
+  }
+}

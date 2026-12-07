@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "specification": {
+    "path": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-architecture-20261205-004115\\candidate.archify.md",
+    "sha256": "2baf8fb374557452689c4a152a3c2e91c6503f1a61ae2a73a5485ddf152985fd",
+    "bytes": 18687
+  },
+  "artifact": {
+    "path": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-architecture-20261205-004115\\ticketing-architecture.html",
+    "sha256": "0c1cfddb2ae817f110f561b77f364b3e2a4ab4ab22b21304ba6b7eee7ab0b421",
+    "bytes": 1239061
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "not-run"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-architecture-20261205-004115\\ticketing-architecture.finalize.json",
+    "summaryReceipt": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-architecture-20261205-004115\\ticketing-architecture.finalize-summary.json"
+  },
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.3.2",
+    "availableVersion": "3.3.4",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.3.4",
+    "severity": "normal",
+    "summary": "Defaults Explainer to lightweight offer mode with opt-in proactive and opt-out on-demand, and links contributor card replies to archify.si.",
+    "checkedAt": "2026-12-04T17:40:10.955Z",
+    "source": "cache",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.3.2 → 3.3.4. A previous check at 2026-12-04T17:40:10.955Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.3.4. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:5fe3dc8ea44ba520fb85bdd7ab7f0ceff6ee8c8957eef91d6540dc947d8c5f99"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 5718,
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  }
+}

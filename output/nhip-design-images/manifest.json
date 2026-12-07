@@ -1,0 +1,1997 @@
+{
+  "project": "Nhịp concert booking · design export",
+  "exportDate": "2026-12-06",
+  "description": "Screenshots and section crops of the implemented interactive design, plus sample PDF page previews.",
+  "totalImages": 135,
+  "counts": {
+    "desktop": 32,
+    "mobile": 34,
+    "sections": 62,
+    "documents": 7
+  },
+  "images": [
+    {
+      "category": "desktop",
+      "name": "01-home",
+      "title": "Home and event discovery",
+      "file": "desktop/01-home.png",
+      "width": 1440,
+      "height": 1902,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "desktop-01-home-brand-story",
+      "title": "Brand story · Desktop",
+      "file": "sections/desktop-01-home-brand-story.png",
+      "width": 1296,
+      "height": 161,
+      "source": "desktop/01-home.png",
+      "region": {
+        "height": 145,
+        "width": 1280,
+        "x": 80,
+        "y": 1502
+      }
+    },
+    {
+      "category": "sections",
+      "name": "desktop-01-home-event-discovery",
+      "title": "Event discovery and filters · Desktop",
+      "file": "sections/desktop-01-home-event-discovery.png",
+      "width": 1296,
+      "height": 642,
+      "source": "desktop/01-home.png",
+      "region": {
+        "height": 626,
+        "width": 1280,
+        "x": 80,
+        "y": 876
+      }
+    },
+    {
+      "category": "sections",
+      "name": "desktop-01-home-featured-event",
+      "title": "Featured concert · Desktop",
+      "file": "sections/desktop-01-home-featured-event.png",
+      "width": 1296,
+      "height": 570,
+      "source": "desktop/01-home.png",
+      "region": {
+        "height": 554,
+        "width": 1280,
+        "x": 80,
+        "y": 240
+      }
+    },
+    {
+      "category": "sections",
+      "name": "desktop-01-home-footer",
+      "title": "Footer and help links · Desktop",
+      "file": "sections/desktop-01-home-footer.png",
+      "width": 1440,
+      "height": 204,
+      "source": "desktop/01-home.png",
+      "region": {
+        "height": 196,
+        "width": 1440,
+        "x": 0,
+        "y": 1706
+      }
+    },
+    {
+      "category": "sections",
+      "name": "desktop-01-home-header",
+      "title": "Header and account navigation · Desktop",
+      "file": "sections/desktop-01-home-header.png",
+      "width": 1440,
+      "height": 100,
+      "source": "desktop/01-home.png",
+      "region": {
+        "height": 92,
+        "width": 1440,
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "category": "sections",
+      "name": "desktop-01-home-introduction",
+      "title": "Home introduction · Desktop",
+      "file": "sections/desktop-01-home-introduction.png",
+      "width": 1296,
+      "height": 165,
+      "source": "desktop/01-home.png",
+      "region": {
+        "height": 149,
+        "width": 1280,
+        "x": 80,
+        "y": 92
+      }
+    },
+    {
+      "category": "sections",
+      "name": "desktop-01-home-queue-information",
+      "title": "Waiting room introduction · Desktop",
+      "file": "sections/desktop-01-home-queue-information.png",
+      "width": 1296,
+      "height": 99,
+      "source": "desktop/01-home.png",
+      "region": {
+        "height": 83,
+        "width": 1280,
+        "x": 80,
+        "y": 793
+      }
+    },
+    {
+      "category": "desktop",
+      "name": "02-event-search",
+      "title": "Event search",
+      "file": "desktop/02-event-search.png",
+      "width": 1425,
+      "height": 2042,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "desktop",
+      "name": "03-event-filters",
+      "title": "Genre and city filtering",
+      "file": "desktop/03-event-filters.png",
+      "width": 1425,
+      "height": 1902,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "desktop",
+      "name": "04-event-detail",
+      "title": "Event detail and sale reminder",
+      "file": "desktop/04-event-detail.png",
+      "width": 1359,
+      "height": 990,
+      "capture": "viewport",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "desktop-04-event-detail-event-detail-dialog",
+      "title": "Event details dialog · Desktop",
+      "file": "sections/desktop-04-event-detail-event-detail-dialog.png",
+      "width": 573,
+      "height": 593,
+      "source": "desktop/04-event-detail.png",
+      "region": {
+        "height": 581,
+        "width": 590,
+        "x": 417,
+        "y": 209
+      }
+    },
+    {
+      "category": "desktop",
+      "name": "05-sale-schedule",
+      "title": "Ticket sale schedule",
+      "file": "desktop/05-sale-schedule.png",
+      "width": 1359,
+      "height": 990,
+      "capture": "viewport",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "desktop-05-sale-schedule-sale-schedule-dialog",
+      "title": "Sale schedule dialog · Desktop",
+      "file": "sections/desktop-05-sale-schedule-sale-schedule-dialog.png",
+      "width": 573,
+      "height": 537,
+      "source": "desktop/05-sale-schedule.png",
+      "region": {
+        "height": 525,
+        "width": 590,
+        "x": 417,
+        "y": 237
+      }
+    },
+    {
+      "category": "desktop",
+      "name": "06-waiting-room",
+      "title": "Waiting room in progress",
+      "file": "desktop/06-waiting-room.png",
+      "width": 1425,
+      "height": 1115,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "desktop",
+      "name": "07-waiting-room-ready",
+      "title": "Waiting room admission ready",
+      "file": "desktop/07-waiting-room-ready.png",
+      "width": 1425,
+      "height": 1134,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "desktop",
+      "name": "08-seat-selection-empty",
+      "title": "Seat map and available zones",
+      "file": "desktop/08-seat-selection-empty.png",
+      "width": 1425,
+      "height": 1243,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "desktop-08-seat-selection-empty-booking-summary-empty",
+      "title": "Empty booking summary · Desktop",
+      "file": "sections/desktop-08-seat-selection-empty-booking-summary-empty.png",
+      "width": 346,
+      "height": 578,
+      "source": "desktop/08-seat-selection-empty.png",
+      "region": {
+        "height": 562,
+        "width": 330,
+        "x": 1022,
+        "y": 287
+      }
+    },
+    {
+      "category": "sections",
+      "name": "desktop-08-seat-selection-empty-seat-map",
+      "title": "Venue map and seat availability · Desktop",
+      "file": "sections/desktop-08-seat-selection-empty-seat-map.png",
+      "width": 931,
+      "height": 678,
+      "source": "desktop/08-seat-selection-empty.png",
+      "region": {
+        "height": 662,
+        "width": 915,
+        "x": 72,
+        "y": 287
+      }
+    },
+    {
+      "category": "desktop",
+      "name": "09-seat-selection-selected",
+      "title": "Selected seats and running total",
+      "file": "desktop/09-seat-selection-selected.png",
+      "width": 1425,
+      "height": 1243,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "desktop-09-seat-selection-selected-booking-summary-selected",
+      "title": "Selected ticket summary · Desktop",
+      "file": "sections/desktop-09-seat-selection-selected-booking-summary-selected.png",
+      "width": 346,
+      "height": 625,
+      "source": "desktop/09-seat-selection-selected.png",
+      "region": {
+        "height": 609,
+        "width": 330,
+        "x": 1022,
+        "y": 287
+      }
+    },
+    {
+      "category": "sections",
+      "name": "desktop-09-seat-selection-selected-seat-selection",
+      "title": "Selected seats on the venue map · Desktop",
+      "file": "sections/desktop-09-seat-selection-selected-seat-selection.png",
+      "width": 931,
+      "height": 678,
+      "source": "desktop/09-seat-selection-selected.png",
+      "region": {
+        "height": 662,
+        "width": 915,
+        "x": 72,
+        "y": 287
+      }
+    },
+    {
+      "category": "desktop",
+      "name": "10-ticket-limit",
+      "title": "Four-ticket limit feedback",
+      "file": "desktop/10-ticket-limit.png",
+      "width": 1425,
+      "height": 1243,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "desktop",
+      "name": "11-checkout-vnpay",
+      "title": "Checkout and VNPAY payment option",
+      "file": "desktop/11-checkout-vnpay.png",
+      "width": 1425,
+      "height": 1167,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "desktop-11-checkout-vnpay-checkout-summary",
+      "title": "Checkout price summary · Desktop",
+      "file": "sections/desktop-11-checkout-vnpay-checkout-summary.png",
+      "width": 346,
+      "height": 608,
+      "source": "desktop/11-checkout-vnpay.png",
+      "region": {
+        "height": 592,
+        "width": 330,
+        "x": 1022,
+        "y": 287
+      }
+    },
+    {
+      "category": "sections",
+      "name": "desktop-11-checkout-vnpay-customer-information",
+      "title": "Customer contact form · Desktop",
+      "file": "sections/desktop-11-checkout-vnpay-customer-information.png",
+      "width": 931,
+      "height": 318,
+      "source": "desktop/11-checkout-vnpay.png",
+      "region": {
+        "height": 302,
+        "width": 915,
+        "x": 72,
+        "y": 288
+      }
+    },
+    {
+      "category": "sections",
+      "name": "desktop-11-checkout-vnpay-payment-methods",
+      "title": "Payment method selection · Desktop",
+      "file": "sections/desktop-11-checkout-vnpay-payment-methods.png",
+      "width": 931,
+      "height": 265,
+      "source": "desktop/11-checkout-vnpay.png",
+      "region": {
+        "height": 249,
+        "width": 915,
+        "x": 72,
+        "y": 590
+      }
+    },
+    {
+      "category": "desktop",
+      "name": "12-checkout-momo",
+      "title": "Checkout and MoMo payment option",
+      "file": "desktop/12-checkout-momo.png",
+      "width": 1425,
+      "height": 1167,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "desktop",
+      "name": "13-checkout-validation",
+      "title": "Checkout validation feedback",
+      "file": "desktop/13-checkout-validation.png",
+      "width": 1425,
+      "height": 1214,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "desktop",
+      "name": "14-purchase-success",
+      "title": "Purchase confirmation and ticket preview",
+      "file": "desktop/14-purchase-success.png",
+      "width": 1425,
+      "height": 1061,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "desktop-14-purchase-success-purchase-confirmation",
+      "title": "Purchase confirmation · Desktop",
+      "file": "sections/desktop-14-purchase-success-purchase-confirmation.png",
+      "width": 776,
+      "height": 790,
+      "source": "desktop/14-purchase-success.png",
+      "region": {
+        "height": 774,
+        "width": 760,
+        "x": 332,
+        "y": 92
+      }
+    },
+    {
+      "category": "sections",
+      "name": "desktop-14-purchase-success-sample-ticket",
+      "title": "Electronic ticket preview · Desktop",
+      "file": "sections/desktop-14-purchase-success-sample-ticket.png",
+      "width": 776,
+      "height": 329,
+      "source": "desktop/14-purchase-success.png",
+      "region": {
+        "height": 313,
+        "width": 760,
+        "x": 332,
+        "y": 329
+      }
+    },
+    {
+      "category": "desktop",
+      "name": "15-account-overview",
+      "title": "Account overview",
+      "file": "desktop/15-account-overview.png",
+      "width": 1425,
+      "height": 1601,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "desktop-15-account-overview-account-navigation",
+      "title": "Account navigation · Desktop",
+      "file": "sections/desktop-15-account-overview-account-navigation.png",
+      "width": 221,
+      "height": 477,
+      "source": "desktop/15-account-overview.png",
+      "region": {
+        "height": 461,
+        "width": 205,
+        "x": 72,
+        "y": 181
+      }
+    },
+    {
+      "category": "sections",
+      "name": "desktop-15-account-overview-account-order-history",
+      "title": "Recent orders · Desktop",
+      "file": "sections/desktop-15-account-overview-account-order-history.png",
+      "width": 1044,
+      "height": 255,
+      "source": "desktop/15-account-overview.png",
+      "region": {
+        "height": 239,
+        "width": 1028,
+        "x": 324,
+        "y": 966
+      }
+    },
+    {
+      "category": "sections",
+      "name": "desktop-15-account-overview-next-event-ticket",
+      "title": "Next event ticket · Desktop",
+      "file": "sections/desktop-15-account-overview-next-event-ticket.png",
+      "width": 1044,
+      "height": 301,
+      "source": "desktop/15-account-overview.png",
+      "region": {
+        "height": 285,
+        "width": 1028,
+        "x": 324,
+        "y": 609
+      }
+    },
+    {
+      "category": "desktop",
+      "name": "16-my-tickets",
+      "title": "Ticket wallet with purchase history",
+      "file": "desktop/16-my-tickets.png",
+      "width": 1425,
+      "height": 1621,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "desktop",
+      "name": "17-upcoming-tickets",
+      "title": "Upcoming tickets filter",
+      "file": "desktop/17-upcoming-tickets.png",
+      "width": 1425,
+      "height": 1312,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "desktop",
+      "name": "18-past-tickets",
+      "title": "Past tickets filter",
+      "file": "desktop/18-past-tickets.png",
+      "width": 1425,
+      "height": 1003,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "desktop",
+      "name": "19-order-history",
+      "title": "Order history",
+      "file": "desktop/19-order-history.png",
+      "width": 1425,
+      "height": 1096,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "desktop",
+      "name": "20-order-detail",
+      "title": "Order detail, payment and individual tickets",
+      "file": "desktop/20-order-detail.png",
+      "width": 1425,
+      "height": 2623,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "desktop-20-order-detail-individual-ticket",
+      "title": "Individual ticket and download · Desktop",
+      "file": "sections/desktop-20-order-detail-individual-ticket.png",
+      "width": 1044,
+      "height": 263,
+      "source": "desktop/20-order-detail.png",
+      "region": {
+        "height": 247,
+        "width": 1028,
+        "x": 324,
+        "y": 977
+      }
+    },
+    {
+      "category": "sections",
+      "name": "desktop-20-order-detail-order-documents",
+      "title": "Order documents · Desktop",
+      "file": "sections/desktop-20-order-detail-order-documents.png",
+      "width": 1044,
+      "height": 505,
+      "source": "desktop/20-order-detail.png",
+      "region": {
+        "height": 489,
+        "width": 1028,
+        "x": 324,
+        "y": 1559
+      }
+    },
+    {
+      "category": "sections",
+      "name": "desktop-20-order-detail-order-progress",
+      "title": "Order progress timeline · Desktop",
+      "file": "sections/desktop-20-order-detail-order-progress.png",
+      "width": 1044,
+      "height": 89,
+      "source": "desktop/20-order-detail.png",
+      "region": {
+        "height": 73,
+        "width": 1028,
+        "x": 324,
+        "y": 522
+      }
+    },
+    {
+      "category": "sections",
+      "name": "desktop-20-order-detail-recipient-and-payment",
+      "title": "Recipient and payment details · Desktop",
+      "file": "sections/desktop-20-order-detail-recipient-and-payment.png",
+      "width": 1044,
+      "height": 273,
+      "source": "desktop/20-order-detail.png",
+      "region": {
+        "height": 257,
+        "width": 1028,
+        "x": 324,
+        "y": 625
+      }
+    },
+    {
+      "category": "desktop",
+      "name": "21-documents-center",
+      "title": "PDF document download center",
+      "file": "desktop/21-documents-center.png",
+      "width": 1425,
+      "height": 1693,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "desktop-21-documents-center-document-download-options",
+      "title": "Document download controls · Desktop",
+      "file": "sections/desktop-21-documents-center-document-download-options.png",
+      "width": 1044,
+      "height": 505,
+      "source": "desktop/21-documents-center.png",
+      "region": {
+        "height": 489,
+        "width": 1028,
+        "x": 324,
+        "y": 589
+      }
+    },
+    {
+      "category": "sections",
+      "name": "desktop-21-documents-center-invoice-request-empty",
+      "title": "Invoice request entry · Desktop",
+      "file": "sections/desktop-21-documents-center-invoice-request-empty.png",
+      "width": 1044,
+      "height": 295,
+      "source": "desktop/21-documents-center.png",
+      "region": {
+        "height": 279,
+        "width": 1028,
+        "x": 324,
+        "y": 1149
+      }
+    },
+    {
+      "category": "desktop",
+      "name": "22-invoice-request-form",
+      "title": "Invoice request form",
+      "file": "desktop/22-invoice-request-form.png",
+      "width": 1359,
+      "height": 990,
+      "capture": "viewport",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "desktop-22-invoice-request-form-invoice-request-dialog",
+      "title": "Invoice request dialog · Desktop",
+      "file": "sections/desktop-22-invoice-request-form-invoice-request-dialog.png",
+      "width": 573,
+      "height": 681,
+      "source": "desktop/22-invoice-request-form.png",
+      "region": {
+        "height": 671,
+        "width": 590,
+        "x": 417,
+        "y": 164
+      }
+    },
+    {
+      "category": "desktop",
+      "name": "23-invoice-request-saved",
+      "title": "Saved invoice request",
+      "file": "desktop/23-invoice-request-saved.png",
+      "width": 1425,
+      "height": 1808,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "desktop-23-invoice-request-saved-invoice-request-saved",
+      "title": "Saved invoice details · Desktop",
+      "file": "sections/desktop-23-invoice-request-saved-invoice-request-saved.png",
+      "width": 1044,
+      "height": 409,
+      "source": "desktop/23-invoice-request-saved.png",
+      "region": {
+        "height": 393,
+        "width": 1028,
+        "x": 324,
+        "y": 1149
+      }
+    },
+    {
+      "category": "desktop",
+      "name": "24-user-profile",
+      "title": "User profile and contact information",
+      "file": "desktop/24-user-profile.png",
+      "width": 1425,
+      "height": 1228,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "desktop-24-user-profile-user-profile-form",
+      "title": "Profile contact form · Desktop",
+      "file": "sections/desktop-24-user-profile-user-profile-form.png",
+      "width": 1044,
+      "height": 416,
+      "source": "desktop/24-user-profile.png",
+      "region": {
+        "height": 400,
+        "width": 1028,
+        "x": 324,
+        "y": 390
+      }
+    },
+    {
+      "category": "desktop",
+      "name": "25-help-faq",
+      "title": "Help and frequently asked questions",
+      "file": "desktop/25-help-faq.png",
+      "width": 1359,
+      "height": 990,
+      "capture": "viewport",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "desktop",
+      "name": "26-booking-terms",
+      "title": "Booking terms",
+      "file": "desktop/26-booking-terms.png",
+      "width": 1359,
+      "height": 990,
+      "capture": "viewport",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "desktop",
+      "name": "27-data-privacy",
+      "title": "Account data and privacy",
+      "file": "desktop/27-data-privacy.png",
+      "width": 1359,
+      "height": 990,
+      "capture": "viewport",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "desktop",
+      "name": "28-about-nhip",
+      "title": "About the Nhịp concept",
+      "file": "desktop/28-about-nhip.png",
+      "width": 1359,
+      "height": 990,
+      "capture": "viewport",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "desktop",
+      "name": "29-event-reminder-saved",
+      "title": "Event reminder saved",
+      "file": "desktop/29-event-reminder-saved.png",
+      "width": 1359,
+      "height": 990,
+      "capture": "viewport",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "desktop",
+      "name": "30-no-event-results",
+      "title": "No matching events feedback",
+      "file": "desktop/30-no-event-results.png",
+      "width": 1425,
+      "height": 1686,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "desktop-30-no-event-results-empty-event-results",
+      "title": "No matching events · Desktop",
+      "file": "sections/desktop-30-no-event-results-empty-event-results.png",
+      "width": 1296,
+      "height": 426,
+      "source": "desktop/30-no-event-results.png",
+      "region": {
+        "height": 410,
+        "width": 1280,
+        "x": 72,
+        "y": 876
+      }
+    },
+    {
+      "category": "desktop",
+      "name": "31-order-not-found",
+      "title": "Order not found state",
+      "file": "desktop/31-order-not-found.png",
+      "width": 1440,
+      "height": 1000,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "desktop",
+      "name": "32-profile-save-confirmation",
+      "title": "Profile save confirmation",
+      "file": "desktop/32-profile-save-confirmation.png",
+      "width": 1425,
+      "height": 1267,
+      "capture": "full-page",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "heading": null,
+      "dialog": null
+    },
+    {
+      "category": "mobile",
+      "name": "01-home",
+      "title": "Home and event discovery",
+      "file": "mobile/01-home.png",
+      "width": 375,
+      "height": 2727,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Đi nghe nhạc.",
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "mobile-01-home-brand-story",
+      "title": "Brand story · Mobile",
+      "file": "sections/mobile-01-home-brand-story.png",
+      "width": 351,
+      "height": 261,
+      "source": "mobile/01-home.png",
+      "region": {
+        "height": 245,
+        "width": 335,
+        "x": 20,
+        "y": 2176
+      }
+    },
+    {
+      "category": "sections",
+      "name": "mobile-01-home-event-discovery",
+      "title": "Event discovery and filters · Mobile",
+      "file": "sections/mobile-01-home-event-discovery.png",
+      "width": 351,
+      "height": 938,
+      "source": "mobile/01-home.png",
+      "region": {
+        "height": 922,
+        "width": 335,
+        "x": 20,
+        "y": 1255
+      }
+    },
+    {
+      "category": "sections",
+      "name": "mobile-01-home-featured-event",
+      "title": "Featured concert · Mobile",
+      "file": "sections/mobile-01-home-featured-event.png",
+      "width": 351,
+      "height": 923,
+      "source": "mobile/01-home.png",
+      "region": {
+        "height": 907,
+        "width": 335,
+        "x": 20,
+        "y": 233
+      }
+    },
+    {
+      "category": "sections",
+      "name": "mobile-01-home-footer",
+      "title": "Footer and help links · Mobile",
+      "file": "sections/mobile-01-home-footer.png",
+      "width": 375,
+      "height": 279,
+      "source": "mobile/01-home.png",
+      "region": {
+        "height": 271,
+        "width": 375,
+        "x": 0,
+        "y": 2456
+      }
+    },
+    {
+      "category": "sections",
+      "name": "mobile-01-home-header",
+      "title": "Header and account navigation · Mobile",
+      "file": "sections/mobile-01-home-header.png",
+      "width": 375,
+      "height": 80,
+      "source": "mobile/01-home.png",
+      "region": {
+        "height": 72,
+        "width": 375,
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "category": "sections",
+      "name": "mobile-01-home-introduction",
+      "title": "Home introduction · Mobile",
+      "file": "sections/mobile-01-home-introduction.png",
+      "width": 351,
+      "height": 178,
+      "source": "mobile/01-home.png",
+      "region": {
+        "height": 162,
+        "width": 335,
+        "x": 20,
+        "y": 72
+      }
+    },
+    {
+      "category": "sections",
+      "name": "mobile-01-home-queue-information",
+      "title": "Waiting room introduction · Mobile",
+      "file": "sections/mobile-01-home-queue-information.png",
+      "width": 351,
+      "height": 132,
+      "source": "mobile/01-home.png",
+      "region": {
+        "height": 116,
+        "width": 335,
+        "x": 20,
+        "y": 1139
+      }
+    },
+    {
+      "category": "mobile",
+      "name": "02-event-search",
+      "title": "Event search",
+      "file": "mobile/02-event-search.png",
+      "width": 375,
+      "height": 2833,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Đi nghe nhạc.",
+      "dialog": null
+    },
+    {
+      "category": "mobile",
+      "name": "03-event-filters",
+      "title": "Genre and city filtering",
+      "file": "mobile/03-event-filters.png",
+      "width": 375,
+      "height": 2254,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Đi nghe nhạc.",
+      "dialog": null
+    },
+    {
+      "category": "mobile",
+      "name": "04-event-detail",
+      "title": "Event detail and sale reminder",
+      "file": "mobile/04-event-detail.png",
+      "width": 375,
+      "height": 812,
+      "capture": "viewport",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Đi nghe nhạc.",
+      "dialog": "Blue Hour — Live Session"
+    },
+    {
+      "category": "sections",
+      "name": "mobile-04-event-detail-event-detail-dialog",
+      "title": "Event details dialog · Mobile",
+      "file": "sections/mobile-04-event-detail-event-detail-dialog.png",
+      "width": 340,
+      "height": 522,
+      "source": "mobile/04-event-detail.png",
+      "region": {
+        "height": 526,
+        "width": 337,
+        "x": 19,
+        "y": 159
+      }
+    },
+    {
+      "category": "mobile",
+      "name": "05-sale-schedule",
+      "title": "Ticket sale schedule",
+      "file": "mobile/05-sale-schedule.png",
+      "width": 375,
+      "height": 812,
+      "capture": "viewport",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Đi nghe nhạc.",
+      "dialog": "Đánh dấu những cuộc hẹn."
+    },
+    {
+      "category": "sections",
+      "name": "mobile-05-sale-schedule-sale-schedule-dialog",
+      "title": "Sale schedule dialog · Mobile",
+      "file": "sections/mobile-05-sale-schedule-sale-schedule-dialog.png",
+      "width": 340,
+      "height": 545,
+      "source": "mobile/05-sale-schedule.png",
+      "region": {
+        "height": 549,
+        "width": 337,
+        "x": 19,
+        "y": 147
+      }
+    },
+    {
+      "category": "mobile",
+      "name": "06-waiting-room",
+      "title": "Waiting room in progress",
+      "file": "mobile/06-waiting-room.png",
+      "width": 375,
+      "height": 1177,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Đêm nhạc đáng chờ. Chỗ của bạn trong hàng.",
+      "dialog": null
+    },
+    {
+      "category": "mobile",
+      "name": "07-waiting-room-ready",
+      "title": "Waiting room admission ready",
+      "file": "mobile/07-waiting-room-ready.png",
+      "width": 375,
+      "height": 1186,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Đêm nhạc đáng chờ. Chỗ của bạn trong hàng.",
+      "dialog": null
+    },
+    {
+      "category": "mobile",
+      "name": "08-seat-selection-empty",
+      "title": "Seat map and available zones",
+      "file": "mobile/08-seat-selection-empty.png",
+      "width": 375,
+      "height": 1959,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Chọn chỗ ngồi.",
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "mobile-08-seat-selection-empty-booking-summary-empty",
+      "title": "Empty booking summary · Mobile",
+      "file": "sections/mobile-08-seat-selection-empty-booking-summary-empty.png",
+      "width": 351,
+      "height": 572,
+      "source": "mobile/08-seat-selection-empty.png",
+      "region": {
+        "height": 556,
+        "width": 335,
+        "x": 20,
+        "y": 1097
+      }
+    },
+    {
+      "category": "sections",
+      "name": "mobile-08-seat-selection-empty-seat-map",
+      "title": "Venue map and seat availability · Mobile",
+      "file": "sections/mobile-08-seat-selection-empty-seat-map.png",
+      "width": 351,
+      "height": 781,
+      "source": "mobile/08-seat-selection-empty.png",
+      "region": {
+        "height": 765,
+        "width": 335,
+        "x": 20,
+        "y": 233
+      }
+    },
+    {
+      "category": "mobile",
+      "name": "09-seat-selection-selected",
+      "title": "Selected seats and running total",
+      "file": "mobile/09-seat-selection-selected.png",
+      "width": 375,
+      "height": 2071,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Chọn chỗ ngồi.",
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "mobile-09-seat-selection-selected-booking-summary-selected",
+      "title": "Selected ticket summary · Mobile",
+      "file": "sections/mobile-09-seat-selection-selected-booking-summary-selected.png",
+      "width": 351,
+      "height": 619,
+      "source": "mobile/09-seat-selection-selected.png",
+      "region": {
+        "height": 603,
+        "width": 335,
+        "x": 20,
+        "y": 1097
+      }
+    },
+    {
+      "category": "sections",
+      "name": "mobile-09-seat-selection-selected-seat-selection",
+      "title": "Selected seats on the venue map · Mobile",
+      "file": "sections/mobile-09-seat-selection-selected-seat-selection.png",
+      "width": 351,
+      "height": 781,
+      "source": "mobile/09-seat-selection-selected.png",
+      "region": {
+        "height": 765,
+        "width": 335,
+        "x": 20,
+        "y": 233
+      }
+    },
+    {
+      "category": "mobile",
+      "name": "09b-sticky-booking-bar",
+      "title": "Mobile sticky booking total and action",
+      "file": "mobile/09b-sticky-booking-bar.png",
+      "width": 390,
+      "height": 844,
+      "capture": "viewport",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Chọn chỗ ngồi.",
+      "dialog": null
+    },
+    {
+      "category": "mobile",
+      "name": "10-ticket-limit",
+      "title": "Four-ticket limit feedback",
+      "file": "mobile/10-ticket-limit.png",
+      "width": 375,
+      "height": 2145,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Chọn chỗ ngồi.",
+      "dialog": null
+    },
+    {
+      "category": "mobile",
+      "name": "11-checkout-vnpay",
+      "title": "Checkout and VNPAY payment option",
+      "file": "mobile/11-checkout-vnpay.png",
+      "width": 375,
+      "height": 1921,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Một bước nữa là đến đêm nhạc.",
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "mobile-11-checkout-vnpay-checkout-summary",
+      "title": "Checkout price summary · Mobile",
+      "file": "sections/mobile-11-checkout-vnpay-checkout-summary.png",
+      "width": 351,
+      "height": 605,
+      "source": "mobile/11-checkout-vnpay.png",
+      "region": {
+        "height": 589,
+        "width": 335,
+        "x": 20,
+        "y": 1026
+      }
+    },
+    {
+      "category": "sections",
+      "name": "mobile-11-checkout-vnpay-customer-information",
+      "title": "Customer contact form · Mobile",
+      "file": "sections/mobile-11-checkout-vnpay-customer-information.png",
+      "width": 351,
+      "height": 400,
+      "source": "mobile/11-checkout-vnpay.png",
+      "region": {
+        "height": 384,
+        "width": 335,
+        "x": 20,
+        "y": 268
+      }
+    },
+    {
+      "category": "mobile",
+      "name": "12-checkout-momo",
+      "title": "Checkout and MoMo payment option",
+      "file": "mobile/12-checkout-momo.png",
+      "width": 375,
+      "height": 1921,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Một bước nữa là đến đêm nhạc.",
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "mobile-12-checkout-momo-payment-methods",
+      "title": "Payment method selection · Mobile",
+      "file": "sections/mobile-12-checkout-momo-payment-methods.png",
+      "width": 351,
+      "height": 275,
+      "source": "mobile/12-checkout-momo.png",
+      "region": {
+        "height": 259,
+        "width": 335,
+        "x": 20,
+        "y": 652
+      }
+    },
+    {
+      "category": "mobile",
+      "name": "13-checkout-validation",
+      "title": "Checkout validation feedback",
+      "file": "mobile/13-checkout-validation.png",
+      "width": 375,
+      "height": 1992,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Một bước nữa là đến đêm nhạc.",
+      "dialog": null
+    },
+    {
+      "category": "mobile",
+      "name": "14-purchase-success",
+      "title": "Purchase confirmation and ticket preview",
+      "file": "mobile/14-purchase-success.png",
+      "width": 375,
+      "height": 1160,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Hẹn bạn ở đêm nhạc.",
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "mobile-14-purchase-success-purchase-confirmation",
+      "title": "Purchase confirmation · Mobile",
+      "file": "sections/mobile-14-purchase-success-purchase-confirmation.png",
+      "width": 351,
+      "height": 834,
+      "source": "mobile/14-purchase-success.png",
+      "region": {
+        "height": 818,
+        "width": 335,
+        "x": 20,
+        "y": 72
+      }
+    },
+    {
+      "category": "sections",
+      "name": "mobile-14-purchase-success-sample-ticket",
+      "title": "Electronic ticket preview · Mobile",
+      "file": "sections/mobile-14-purchase-success-sample-ticket.png",
+      "width": 351,
+      "height": 363,
+      "source": "mobile/14-purchase-success.png",
+      "region": {
+        "height": 347,
+        "width": 335,
+        "x": 20,
+        "y": 271
+      }
+    },
+    {
+      "category": "mobile",
+      "name": "15-account-overview",
+      "title": "Account overview",
+      "file": "mobile/15-account-overview.png",
+      "width": 375,
+      "height": 2036,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Những cuộc hẹn của bạn.",
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "mobile-15-account-overview-account-navigation",
+      "title": "Account navigation · Mobile",
+      "file": "sections/mobile-15-account-overview-account-navigation.png",
+      "width": 351,
+      "height": 139,
+      "source": "mobile/15-account-overview.png",
+      "region": {
+        "height": 123,
+        "width": 335,
+        "x": 20,
+        "y": 143
+      }
+    },
+    {
+      "category": "sections",
+      "name": "mobile-15-account-overview-account-order-history",
+      "title": "Recent orders · Mobile",
+      "file": "sections/mobile-15-account-overview-account-order-history.png",
+      "width": 351,
+      "height": 318,
+      "source": "mobile/15-account-overview.png",
+      "region": {
+        "height": 302,
+        "width": 335,
+        "x": 20,
+        "y": 1219
+      }
+    },
+    {
+      "category": "sections",
+      "name": "mobile-15-account-overview-next-event-ticket",
+      "title": "Next event ticket · Mobile",
+      "file": "sections/mobile-15-account-overview-next-event-ticket.png",
+      "width": 351,
+      "height": 384,
+      "source": "mobile/15-account-overview.png",
+      "region": {
+        "height": 368,
+        "width": 335,
+        "x": 20,
+        "y": 779
+      }
+    },
+    {
+      "category": "mobile",
+      "name": "16-my-tickets",
+      "title": "Ticket wallet with purchase history",
+      "file": "mobile/16-my-tickets.png",
+      "width": 375,
+      "height": 2082,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Vé của tôi.",
+      "dialog": null
+    },
+    {
+      "category": "mobile",
+      "name": "17-upcoming-tickets",
+      "title": "Upcoming tickets filter",
+      "file": "mobile/17-upcoming-tickets.png",
+      "width": 375,
+      "height": 1673,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Vé của tôi.",
+      "dialog": null
+    },
+    {
+      "category": "mobile",
+      "name": "18-past-tickets",
+      "title": "Past tickets filter",
+      "file": "mobile/18-past-tickets.png",
+      "width": 375,
+      "height": 1299,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Vé của tôi.",
+      "dialog": null
+    },
+    {
+      "category": "mobile",
+      "name": "19-order-history",
+      "title": "Order history",
+      "file": "mobile/19-order-history.png",
+      "width": 375,
+      "height": 1399,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Lịch sử đơn hàng.",
+      "dialog": null
+    },
+    {
+      "category": "mobile",
+      "name": "20-order-detail",
+      "title": "Order detail, payment and individual tickets",
+      "file": "mobile/20-order-detail.png",
+      "width": 375,
+      "height": 3096,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Chi tiết đơn hàng.",
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "mobile-20-order-detail-individual-ticket",
+      "title": "Individual ticket and download · Mobile",
+      "file": "sections/mobile-20-order-detail-individual-ticket.png",
+      "width": 351,
+      "height": 240,
+      "source": "mobile/20-order-detail.png",
+      "region": {
+        "height": 224,
+        "width": 335,
+        "x": 20,
+        "y": 1321
+      }
+    },
+    {
+      "category": "sections",
+      "name": "mobile-20-order-detail-order-documents",
+      "title": "Order documents · Mobile",
+      "file": "sections/mobile-20-order-detail-order-documents.png",
+      "width": 351,
+      "height": 549,
+      "source": "mobile/20-order-detail.png",
+      "region": {
+        "height": 533,
+        "width": 335,
+        "x": 20,
+        "y": 1884
+      }
+    },
+    {
+      "category": "sections",
+      "name": "mobile-20-order-detail-order-progress",
+      "title": "Order progress timeline · Mobile",
+      "file": "sections/mobile-20-order-detail-order-progress.png",
+      "width": 351,
+      "height": 99,
+      "source": "mobile/20-order-detail.png",
+      "region": {
+        "height": 83,
+        "width": 335,
+        "x": 20,
+        "y": 675
+      }
+    },
+    {
+      "category": "sections",
+      "name": "mobile-20-order-detail-recipient-and-payment",
+      "title": "Recipient and payment details · Mobile",
+      "file": "sections/mobile-20-order-detail-recipient-and-payment.png",
+      "width": 351,
+      "height": 448,
+      "source": "mobile/20-order-detail.png",
+      "region": {
+        "height": 432,
+        "width": 335,
+        "x": 20,
+        "y": 787
+      }
+    },
+    {
+      "category": "mobile",
+      "name": "21-documents-center",
+      "title": "PDF document download center",
+      "file": "mobile/21-documents-center.png",
+      "width": 375,
+      "height": 2060,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Chứng từ & hóa đơn.",
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "mobile-21-documents-center-document-download-options",
+      "title": "Document download controls · Mobile",
+      "file": "sections/mobile-21-documents-center-document-download-options.png",
+      "width": 351,
+      "height": 549,
+      "source": "mobile/21-documents-center.png",
+      "region": {
+        "height": 533,
+        "width": 335,
+        "x": 20,
+        "y": 786
+      }
+    },
+    {
+      "category": "sections",
+      "name": "mobile-21-documents-center-invoice-request-empty",
+      "title": "Invoice request entry · Mobile",
+      "file": "sections/mobile-21-documents-center-invoice-request-empty.png",
+      "width": 351,
+      "height": 358,
+      "source": "mobile/21-documents-center.png",
+      "region": {
+        "height": 342,
+        "width": 335,
+        "x": 20,
+        "y": 1408
+      }
+    },
+    {
+      "category": "mobile",
+      "name": "22-invoice-request-form",
+      "title": "Invoice request form",
+      "file": "mobile/22-invoice-request-form.png",
+      "width": 375,
+      "height": 812,
+      "capture": "viewport",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Chứng từ & hóa đơn.",
+      "dialog": "Thông tin yêu cầu hóa đơn"
+    },
+    {
+      "category": "sections",
+      "name": "mobile-22-invoice-request-form-invoice-request-dialog",
+      "title": "Invoice request dialog · Mobile",
+      "file": "sections/mobile-22-invoice-request-form-invoice-request-dialog.png",
+      "width": 340,
+      "height": 699,
+      "source": "mobile/22-invoice-request-form.png",
+      "region": {
+        "height": 709,
+        "width": 337,
+        "x": 19,
+        "y": 67
+      }
+    },
+    {
+      "category": "mobile",
+      "name": "22b-invoice-request-form-bottom",
+      "title": "Invoice request form lower fields and action",
+      "file": "mobile/22b-invoice-request-form-bottom.png",
+      "width": 375,
+      "height": 812,
+      "capture": "viewport",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Chứng từ & hóa đơn.",
+      "dialog": "Thông tin yêu cầu hóa đơn"
+    },
+    {
+      "category": "mobile",
+      "name": "23-invoice-request-saved",
+      "title": "Saved invoice request",
+      "file": "mobile/23-invoice-request-saved.png",
+      "width": 375,
+      "height": 2210,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Chứng từ & hóa đơn.",
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "mobile-23-invoice-request-saved-invoice-request-saved",
+      "title": "Saved invoice details · Mobile",
+      "file": "sections/mobile-23-invoice-request-saved-invoice-request-saved.png",
+      "width": 351,
+      "height": 507,
+      "source": "mobile/23-invoice-request-saved.png",
+      "region": {
+        "height": 491,
+        "width": 335,
+        "x": 20,
+        "y": 1408
+      }
+    },
+    {
+      "category": "mobile",
+      "name": "24-user-profile",
+      "title": "User profile and contact information",
+      "file": "mobile/24-user-profile.png",
+      "width": 375,
+      "height": 1627,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Thông tin của bạn.",
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "mobile-24-user-profile-user-profile-form",
+      "title": "Profile contact form · Mobile",
+      "file": "sections/mobile-24-user-profile-user-profile-form.png",
+      "width": 351,
+      "height": 553,
+      "source": "mobile/24-user-profile.png",
+      "region": {
+        "height": 537,
+        "width": 335,
+        "x": 20,
+        "y": 527
+      }
+    },
+    {
+      "category": "mobile",
+      "name": "25-help-faq",
+      "title": "Help and frequently asked questions",
+      "file": "mobile/25-help-faq.png",
+      "width": 375,
+      "height": 812,
+      "capture": "viewport",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Thông tin của bạn.",
+      "dialog": "Một chút hỗ trợ."
+    },
+    {
+      "category": "mobile",
+      "name": "26-booking-terms",
+      "title": "Booking terms",
+      "file": "mobile/26-booking-terms.png",
+      "width": 375,
+      "height": 812,
+      "capture": "viewport",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Thông tin của bạn.",
+      "dialog": "Điều kiện đặt vé mẫu."
+    },
+    {
+      "category": "mobile",
+      "name": "27-data-privacy",
+      "title": "Account data and privacy",
+      "file": "mobile/27-data-privacy.png",
+      "width": 375,
+      "height": 812,
+      "capture": "viewport",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Thông tin của bạn.",
+      "dialog": "Dữ liệu trong bản mẫu."
+    },
+    {
+      "category": "mobile",
+      "name": "28-about-nhip",
+      "title": "About the Nhịp concept",
+      "file": "mobile/28-about-nhip.png",
+      "width": 375,
+      "height": 812,
+      "capture": "viewport",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Thông tin của bạn.",
+      "dialog": "Âm nhạc, gần hơn."
+    },
+    {
+      "category": "mobile",
+      "name": "29-event-reminder-saved",
+      "title": "Event reminder saved",
+      "file": "mobile/29-event-reminder-saved.png",
+      "width": 375,
+      "height": 812,
+      "capture": "viewport",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Đi nghe nhạc.",
+      "dialog": "Blue Hour — Live Session"
+    },
+    {
+      "category": "mobile",
+      "name": "30-no-event-results",
+      "title": "No matching events feedback",
+      "file": "mobile/30-no-event-results.png",
+      "width": 375,
+      "height": 2236,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Đi nghe nhạc.",
+      "dialog": null
+    },
+    {
+      "category": "sections",
+      "name": "mobile-30-no-event-results-empty-event-results",
+      "title": "No matching events · Mobile",
+      "file": "sections/mobile-30-no-event-results-empty-event-results.png",
+      "width": 351,
+      "height": 447,
+      "source": "mobile/30-no-event-results.png",
+      "region": {
+        "height": 431,
+        "width": 335,
+        "x": 20,
+        "y": 1255
+      }
+    },
+    {
+      "category": "mobile",
+      "name": "31-order-not-found",
+      "title": "Order not found state",
+      "file": "mobile/31-order-not-found.png",
+      "width": 375,
+      "height": 1130,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Chi tiết đơn hàng.",
+      "dialog": null
+    },
+    {
+      "category": "mobile",
+      "name": "32-profile-save-confirmation",
+      "title": "Profile save confirmation",
+      "file": "mobile/32-profile-save-confirmation.png",
+      "width": 375,
+      "height": 1666,
+      "capture": "full-page",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "heading": "Thông tin của bạn.",
+      "dialog": null
+    },
+    {
+      "category": "documents",
+      "name": "01-electronic-ticket",
+      "title": "Individual electronic ticket",
+      "file": "documents/01-electronic-ticket.png",
+      "width": 745,
+      "height": 1053,
+      "capture": "PDF preview"
+    },
+    {
+      "category": "documents",
+      "name": "02-ticket-bundle-page-1",
+      "title": "Ticket bundle · page 1",
+      "file": "documents/02-ticket-bundle-page-1.png",
+      "width": 745,
+      "height": 1053,
+      "capture": "PDF preview"
+    },
+    {
+      "category": "documents",
+      "name": "03-ticket-bundle-page-2",
+      "title": "Ticket bundle · page 2",
+      "file": "documents/03-ticket-bundle-page-2.png",
+      "width": 745,
+      "height": 1053,
+      "capture": "PDF preview"
+    },
+    {
+      "category": "documents",
+      "name": "04-booking-confirmation",
+      "title": "Booking confirmation",
+      "file": "documents/04-booking-confirmation.png",
+      "width": 745,
+      "height": 1053,
+      "capture": "PDF preview"
+    },
+    {
+      "category": "documents",
+      "name": "05-seating-confirmation",
+      "title": "Seat assignment confirmation",
+      "file": "documents/05-seating-confirmation.png",
+      "width": 745,
+      "height": 1053,
+      "capture": "PDF preview"
+    },
+    {
+      "category": "documents",
+      "name": "06-payment-confirmation",
+      "title": "Payment confirmation",
+      "file": "documents/06-payment-confirmation.png",
+      "width": 745,
+      "height": 1053,
+      "capture": "PDF preview"
+    },
+    {
+      "category": "documents",
+      "name": "07-invoice-request-summary",
+      "title": "Invoice request summary",
+      "file": "documents/07-invoice-request-summary.png",
+      "width": 745,
+      "height": 1053,
+      "capture": "PDF preview"
+    }
+  ]
+}

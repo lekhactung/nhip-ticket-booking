@@ -1,0 +1,728 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "startedAt": "2026-12-04T17:47:23.822Z",
+  "specification": {
+    "path": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-architecture-20261205-004115\\candidate.archify.md",
+    "sha256": "2baf8fb374557452689c4a152a3c2e91c6503f1a61ae2a73a5485ddf152985fd",
+    "bytes": 18687
+  },
+  "artifact": {
+    "path": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-architecture-20261205-004115\\ticketing-architecture.html",
+    "sha256": "0c1cfddb2ae817f110f561b77f364b3e2a4ab4ab22b21304ba6b7eee7ab0b421",
+    "bytes": 1239061
+  },
+  "stages": {
+    "browser-check": {
+      "status": "not-run",
+      "execution": "not-requested"
+    },
+    "validate": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": null,
+      "execution": "embedded-in-deliver",
+      "command": [
+        "D:\\nodejs\\node.exe",
+        "C:\\Users\\tungl\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "deliver",
+        "explainer",
+        "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-architecture-20261205-004115\\candidate.archify.md",
+        "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-architecture-20261205-004115\\ticketing-architecture.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": true,
+        "command": "validate",
+        "specification": {
+          "sha256": "2baf8fb374557452689c4a152a3c2e91c6503f1a61ae2a73a5485ddf152985fd",
+          "bytes": 18687
+        },
+        "validation": {
+          "checksPassed": 4,
+          "checkCount": 4,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        }
+      }
+    },
+    "deliver": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 2976,
+      "command": [
+        "D:\\nodejs\\node.exe",
+        "C:\\Users\\tungl\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "deliver",
+        "explainer",
+        "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-architecture-20261205-004115\\candidate.archify.md",
+        "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-architecture-20261205-004115\\ticketing-architecture.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "receiptId": "4e17590d-b204-45d7-ae62-9123e548266f",
+        "ok": true,
+        "command": "deliver",
+        "type": "explainer",
+        "input": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-architecture-20261205-004115\\candidate.archify.md",
+        "output": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-architecture-20261205-004115\\ticketing-architecture.html",
+        "explainer": {
+          "preparedSha256": "01c2046dfcc880988e36ecfe9705702578ff9e1bbd39f4950aef9888a400e9d3",
+          "dependencies": [
+            {
+              "kind": "diagram-spec",
+              "id": "sale-system",
+              "inline": true,
+              "sha256": "94c9547740141077bdf1700df26beaf7c521557b62e01aa064dc06d52a9da401",
+              "bytes": 2934
+            },
+            {
+              "kind": "diagram-spec",
+              "id": "purchase-success",
+              "inline": true,
+              "sha256": "321fb49df9c985bc981eefcee5c6d48a4cac4214a1b980346a934dc95705497d",
+              "bytes": 2354
+            }
+          ]
+        },
+        "specification": {
+          "sha256": "2baf8fb374557452689c4a152a3c2e91c6503f1a61ae2a73a5485ddf152985fd",
+          "bytes": 18687
+        },
+        "artifact": {
+          "sha256": "0c1cfddb2ae817f110f561b77f364b3e2a4ab4ab22b21304ba6b7eee7ab0b421",
+          "bytes": 1239061
+        },
+        "validation": {
+          "checksPassed": 4,
+          "checkCount": 4,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        },
+        "updateNotice": {
+          "embedded": true,
+          "installedVersion": "3.3.2",
+          "availableVersion": "3.3.4"
+        },
+        "update": {
+          "status": "unavailable",
+          "installedVersion": null,
+          "availableVersion": null,
+          "releaseNotes": null,
+          "checkedAt": null,
+          "source": null,
+          "noticeRequired": false,
+          "noticeText": null,
+          "reason": "disabled"
+        }
+      }
+    },
+    "check": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 1587,
+      "command": [
+        "D:\\nodejs\\node.exe",
+        "C:\\Users\\tungl\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "check",
+        "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-architecture-20261205-004115\\ticketing-architecture.html",
+        "--require-provenance"
+      ],
+      "receipt": {
+        "ok": true,
+        "file": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-architecture-20261205-004115\\ticketing-architecture.html",
+        "family": "explainer",
+        "artifact": {
+          "sha256": "0c1cfddb2ae817f110f561b77f364b3e2a4ab4ab22b21304ba6b7eee7ab0b421",
+          "bytes": 1239061
+        },
+        "checks": [
+          {
+            "name": "explainer_structure",
+            "ok": true,
+            "details": [
+              "143 unique DOM IDs"
+            ]
+          },
+          {
+            "name": "explainer_payload_identity",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "explainer_dependencies",
+            "ok": true,
+            "details": [
+              "2 frozen dependencies"
+            ]
+          },
+          {
+            "name": "explainer_native_diagrams",
+            "ok": true,
+            "details": [
+              "sale-system: pass",
+              "purchase-success: pass"
+            ]
+          }
+        ],
+        "composition": {
+          "schemaVersion": 1,
+          "profile": "showcase",
+          "status": "pass",
+          "summary": {
+            "errors": 0,
+            "warnings": 0
+          },
+          "issues": [],
+          "nativeDiagrams": [
+            {
+              "id": "sale-system",
+              "receipt": {
+                "ok": true,
+                "file": "C:\\Users\\tungl\\AppData\\Local\\Temp\\archify-explainer-check-7vYxqV\\child.html",
+                "artifact": {
+                  "sha256": "296f15219c7a3ccae1ab9501f274adf85cdabff58262e15b3313d915f3fb60c7",
+                  "bytes": 957252
+                },
+                "checks": [
+                  {
+                    "name": "single_svg",
+                    "ok": true,
+                    "details": [
+                      "found 1 <svg> block(s)"
+                    ]
+                  },
+                  {
+                    "name": "finite_svg",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "orthogonal_arrows",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "label_route_clearance",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "relationship_crossings",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "relationship_corridors",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "container_border_runs",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "route_rhythm",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "legend_clearance",
+                    "ok": true,
+                    "details": []
+                  }
+                ],
+                "composition": {
+                  "schemaVersion": 1,
+                  "profile": "showcase",
+                  "status": "pass",
+                  "summary": {
+                    "errors": 0,
+                    "warnings": 0
+                  },
+                  "metrics": {
+                    "properCrossings": 0,
+                    "resolvedCrossovers": 5,
+                    "ambiguousCorridors": 0,
+                    "arrowheadCollisions": 0,
+                    "containerBorderRuns": 0,
+                    "labelRouteClearanceIssues": 0,
+                    "labelCanvasOverflowIssues": 0,
+                    "minLabelRouteClearance": 5,
+                    "desktopReadabilityIssues": 0,
+                    "viewportHeightIssues": 0,
+                    "minProjectedNodeTextPx": 6.269212855146717,
+                    "maxBends": 4,
+                    "routesOverSuggestedBends": 1,
+                    "maxStretch": 1.289,
+                    "routesOverSuggestedStretch": 0,
+                    "minSegmentPx": 16,
+                    "minInteriorSegmentPx": 26,
+                    "shortSegmentCount": 0,
+                    "shortEndpointSegmentCount": 0,
+                    "shortInteriorSegmentCount": 0,
+                    "microSegmentCount": 0
+                  },
+                  "suggestedLimits": {
+                    "bendsPerRelationship": 2,
+                    "stretch": 1.35,
+                    "segmentPx": 16,
+                    "microSegmentPx": 8
+                  },
+                  "routeReview": {
+                    "crossings": [
+                      {
+                        "left": {
+                          "id": "edge-to-waiting-1",
+                          "from": "edge",
+                          "to": "waiting",
+                          "label": "booking routes",
+                          "collectionIndex": 2,
+                          "artifactIndex": 3
+                        },
+                        "right": {
+                          "id": "relay-to-database-1",
+                          "from": "relay",
+                          "to": "database",
+                          "label": "read outbox",
+                          "collectionIndex": 10,
+                          "artifactIndex": 11
+                        },
+                        "point": [
+                          514,
+                          263
+                        ]
+                      },
+                      {
+                        "left": {
+                          "id": "waiting-to-ingress-1",
+                          "from": "waiting",
+                          "to": "ingress",
+                          "label": "admitted only",
+                          "collectionIndex": 3,
+                          "artifactIndex": 4
+                        },
+                        "right": {
+                          "id": "relay-to-database-1",
+                          "from": "relay",
+                          "to": "database",
+                          "label": "read outbox",
+                          "collectionIndex": 10,
+                          "artifactIndex": 11
+                        },
+                        "point": [
+                          790,
+                          263
+                        ]
+                      },
+                      {
+                        "left": {
+                          "id": "ingress-to-booking-1",
+                          "from": "ingress",
+                          "to": "booking",
+                          "label": "authenticated",
+                          "collectionIndex": 4,
+                          "artifactIndex": 5
+                        },
+                        "right": {
+                          "id": "relay-to-database-1",
+                          "from": "relay",
+                          "to": "database",
+                          "label": "read outbox",
+                          "collectionIndex": 10,
+                          "artifactIndex": 11
+                        },
+                        "point": [
+                          1216.95,
+                          263
+                        ]
+                      },
+                      {
+                        "left": {
+                          "id": "booking-to-database-1",
+                          "from": "booking",
+                          "to": "database",
+                          "label": "atomic holds",
+                          "collectionIndex": 5,
+                          "artifactIndex": 6
+                        },
+                        "right": {
+                          "id": "relay-to-database-1",
+                          "from": "relay",
+                          "to": "database",
+                          "label": "read outbox",
+                          "collectionIndex": 10,
+                          "artifactIndex": 11
+                        },
+                        "point": [
+                          1276,
+                          263
+                        ],
+                        "sharedNode": "database"
+                      },
+                      {
+                        "left": {
+                          "id": "booking-to-cache-1",
+                          "from": "booking",
+                          "to": "cache",
+                          "label": "cached reads",
+                          "collectionIndex": 6,
+                          "artifactIndex": 7
+                        },
+                        "right": {
+                          "id": "relay-to-database-1",
+                          "from": "relay",
+                          "to": "database",
+                          "label": "read outbox",
+                          "collectionIndex": 10,
+                          "artifactIndex": 11
+                        },
+                        "point": [
+                          1232,
+                          263
+                        ]
+                      }
+                    ],
+                    "crowdedSides": [
+                      {
+                        "node": "database",
+                        "label": "PostgreSQL primary",
+                        "side": "left",
+                        "relationships": 4,
+                        "sidePx": 60,
+                        "neededPx": 74
+                      }
+                    ],
+                    "detours": [
+                      {
+                        "relationship": {
+                          "id": "relay-to-database-1",
+                          "from": "relay",
+                          "to": "database",
+                          "label": "read outbox",
+                          "collectionIndex": 10,
+                          "artifactIndex": 11
+                        },
+                        "bends": 4,
+                        "stretch": 1.029,
+                        "directCorridorBlockers": [
+                          {
+                            "id": "waiting",
+                            "label": "Waiting room",
+                            "box": [
+                              592,
+                              266,
+                              120,
+                              60
+                            ]
+                          },
+                          {
+                            "id": "booking",
+                            "label": "Booking API replicas",
+                            "box": [
+                              1144,
+                              266,
+                              148,
+                              60
+                            ]
+                          },
+                          {
+                            "id": "provider",
+                            "label": "Payment provider",
+                            "box": [
+                              1420,
+                              266,
+                              122,
+                              60
+                            ]
+                          },
+                          {
+                            "id": "callbacks",
+                            "label": "Payment IPN service",
+                            "box": [
+                              1696,
+                              266,
+                              142,
+                              60
+                            ]
+                          },
+                          {
+                            "id": "jobs",
+                            "label": "SQS job queues",
+                            "box": [
+                              316,
+                              266,
+                              120,
+                              60
+                            ]
+                          },
+                          {
+                            "id": "delivery",
+                            "label": "Email and SMS",
+                            "box": [
+                              868,
+                              266,
+                              120,
+                              60
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "leadingSpace": {
+                    "measured": true,
+                    "emptyTopPx": 80,
+                    "emptyTopRatio": 0.132,
+                    "occupiedTop": 80,
+                    "viewBoxTop": 0,
+                    "canvasHeight": 604,
+                    "typicalNodeHeight": 60,
+                    "reviewSuggested": false
+                  },
+                  "desktopReadability": {
+                    "budgetBasis": "recognized-declared-wide",
+                    "readerContract": "declared-wide-v1",
+                    "availableDiagramWidth": 1346,
+                    "actualBudgetPx": 1346,
+                    "actualReaderWidth": 1376,
+                    "desiredReaderWidth": 1640.25,
+                    "viewportCap": 1376,
+                    "limit": "viewport-cap",
+                    "requestedTargetPx": 7.5,
+                    "requestedTargetMet": false,
+                    "hardFloorPx": 6,
+                    "hardFloorMet": true,
+                    "minimumOwner": {
+                      "kind": "edge",
+                      "id": "buyers-to-edge-1",
+                      "from": "buyers",
+                      "to": "edge"
+                    },
+                    "minimumSourceTextPx": 10,
+                    "minimumProjectedTextPx": 6.269212855146717,
+                    "semanticTextCount": 30
+                  },
+                  "issues": [
+                    {
+                      "severity": "info",
+                      "code": "composition/label-route-ownership",
+                      "label": "publish",
+                      "labelRelationship": {
+                        "id": "relay-to-jobs-1",
+                        "from": "relay",
+                        "to": "jobs",
+                        "label": "publish",
+                        "collectionIndex": 11,
+                        "artifactIndex": 12
+                      },
+                      "otherRelationship": {
+                        "id": "relay-to-database-1",
+                        "from": "relay",
+                        "to": "database",
+                        "label": "read outbox",
+                        "collectionIndex": 10,
+                        "artifactIndex": 11
+                      },
+                      "ownClearance": 6,
+                      "otherClearance": 5.1,
+                      "labelRect": {
+                        "x": 216.2,
+                        "y": 283,
+                        "width": 43.6,
+                        "height": 14
+                      },
+                      "detail": "Label \"publish\" is closer to relationship id \"relay-to-database-1\" (\"relay\" -> \"database\") than to its own route."
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "purchase-success",
+              "receipt": {
+                "ok": true,
+                "file": "C:\\Users\\tungl\\AppData\\Local\\Temp\\archify-explainer-check-r3Ltn7\\child.html",
+                "artifact": {
+                  "sha256": "d5577c3f57ea441426ce9e6a36129ef549cc01cf42eb8a65f18c499691174ce0",
+                  "bytes": 936698
+                },
+                "checks": [
+                  {
+                    "name": "single_svg",
+                    "ok": true,
+                    "details": [
+                      "found 1 <svg> block(s)"
+                    ]
+                  },
+                  {
+                    "name": "finite_svg",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "orthogonal_arrows",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "label_route_clearance",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "relationship_crossings",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "relationship_corridors",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "container_border_runs",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "route_rhythm",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "legend_clearance",
+                    "ok": true,
+                    "details": []
+                  }
+                ],
+                "composition": {
+                  "schemaVersion": 1,
+                  "profile": "showcase",
+                  "status": "pass",
+                  "summary": {
+                    "errors": 0,
+                    "warnings": 0
+                  },
+                  "metrics": {
+                    "properCrossings": 0,
+                    "resolvedCrossovers": 0,
+                    "ambiguousCorridors": 0,
+                    "arrowheadCollisions": 0,
+                    "containerBorderRuns": 0,
+                    "labelRouteClearanceIssues": 0,
+                    "labelCanvasOverflowIssues": 0,
+                    "minLabelRouteClearance": 28,
+                    "desktopReadabilityIssues": 0,
+                    "viewportHeightIssues": 0,
+                    "minProjectedNodeTextPx": 11,
+                    "maxBends": 0,
+                    "routesOverSuggestedBends": 0,
+                    "maxStretch": 1,
+                    "routesOverSuggestedStretch": 0,
+                    "minSegmentPx": 156.8,
+                    "minInteriorSegmentPx": null,
+                    "shortSegmentCount": 0,
+                    "shortEndpointSegmentCount": 0,
+                    "shortInteriorSegmentCount": 0,
+                    "microSegmentCount": 0
+                  },
+                  "suggestedLimits": {
+                    "bendsPerRelationship": 2,
+                    "stretch": 1.35,
+                    "segmentPx": 16,
+                    "microSegmentPx": 8
+                  },
+                  "routeReview": {
+                    "crossings": [],
+                    "detours": []
+                  },
+                  "leadingSpace": {
+                    "measured": false,
+                    "reviewSuggested": false
+                  },
+                  "sequenceColumnSpace": {
+                    "measured": true,
+                    "columnFit": "spread",
+                    "participantCount": 5,
+                    "occupiedRight": 880,
+                    "viewBoxLeft": 0,
+                    "canvasWidth": 920,
+                    "emptyRightPx": 40,
+                    "emptyRightRatio": 0.043,
+                    "typicalParticipantWidth": 135,
+                    "reviewSuggested": false
+                  },
+                  "desktopReadability": {
+                    "budgetBasis": "legacy-930",
+                    "readerContract": "declared-wide-v1",
+                    "availableDiagramWidth": 930,
+                    "actualBudgetPx": 930,
+                    "limit": "legacy",
+                    "requestedTargetPx": null,
+                    "requestedTargetMet": null,
+                    "hardFloorPx": 6,
+                    "hardFloorMet": true,
+                    "minimumOwner": {
+                      "kind": "edge",
+                      "id": "buyer-to-api-1",
+                      "from": "buyer",
+                      "to": "api"
+                    },
+                    "minimumSourceTextPx": 11,
+                    "minimumProjectedTextPx": 11,
+                    "semanticTextCount": 24
+                  },
+                  "issues": []
+                }
+              }
+            }
+          ]
+        },
+        "diagnostics": [],
+        "provenance": "current",
+        "deliveryReceiptId": "4e17590d-b204-45d7-ae62-9123e548266f"
+      }
+    }
+  },
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  },
+  "diagnostics": [],
+  "evidence": {
+    "receipt": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-architecture-20261205-004115\\ticketing-architecture.finalize.json",
+    "summaryReceipt": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-architecture-20261205-004115\\ticketing-architecture.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "finishedAt": "2026-12-04T17:47:29.540Z",
+  "durationMs": 5718,
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.3.2",
+    "availableVersion": "3.3.4",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.3.4",
+    "severity": "normal",
+    "summary": "Defaults Explainer to lightweight offer mode with opt-in proactive and opt-out on-demand, and links contributor card replies to archify.si.",
+    "checkedAt": "2026-12-04T17:40:10.955Z",
+    "source": "cache",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.3.2 → 3.3.4. A previous check at 2026-12-04T17:40:10.955Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.3.4. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:5fe3dc8ea44ba520fb85bdd7ab7f0ceff6ee8c8957eef91d6540dc947d8c5f99"
+  }
+}

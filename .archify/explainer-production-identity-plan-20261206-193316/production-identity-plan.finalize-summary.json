@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "specification": {
+    "path": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-production-identity-plan-20261206-193316\\candidate.archify.md",
+    "sha256": "e27cb03721608ba87e3c9950aee13cc4deff640967a5b9ff4e19358a145b9a9a",
+    "bytes": 10242
+  },
+  "artifact": {
+    "path": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-production-identity-plan-20261206-193316\\production-identity-plan.html",
+    "sha256": "0c19b4f610efdbcd2849b1feabf11eb3cb02bf21a9d6458d36968658f2dd41b6",
+    "bytes": 1160278
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "not-run"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-production-identity-plan-20261206-193316\\production-identity-plan.finalize.json",
+    "summaryReceipt": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-production-identity-plan-20261206-193316\\production-identity-plan.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 9050,
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  }
+}

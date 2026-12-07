@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "4e17590d-b204-45d7-ae62-9123e548266f",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-architecture-20261205-004115\\candidate.archify.md",
+  "output": "D:\\LE TUNG\\Project\\Ongoing\\concert-ticket-booking\\.archify\\explainer-ticketing-architecture-20261205-004115\\ticketing-architecture.html",
+  "specification": {
+    "sha256": "2baf8fb374557452689c4a152a3c2e91c6503f1a61ae2a73a5485ddf152985fd",
+    "bytes": 18687
+  },
+  "artifact": {
+    "sha256": "0c1cfddb2ae817f110f561b77f364b3e2a4ab4ab22b21304ba6b7eee7ab0b421",
+    "bytes": 1239061
+  },
+  "explainer": {
+    "preparedSha256": "01c2046dfcc880988e36ecfe9705702578ff9e1bbd39f4950aef9888a400e9d3",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "sale-system",
+        "inline": true,
+        "sha256": "94c9547740141077bdf1700df26beaf7c521557b62e01aa064dc06d52a9da401",
+        "bytes": 2934
+      },
+      {
+        "kind": "diagram-spec",
+        "id": "purchase-success",
+        "inline": true,
+        "sha256": "321fb49df9c985bc981eefcee5c6d48a4cac4214a1b980346a934dc95705497d",
+        "bytes": 2354
+      }
+    ]
+  }
+}
